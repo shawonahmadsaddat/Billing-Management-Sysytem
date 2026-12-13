@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0B1B3B"/>
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="none" stroke="#C99A2E" stroke-width="6" stroke-opacity="0.65"/>
+  <path d="M256 88L128 168v228h256V168L256 88z" fill="#102652" stroke="#D4AF37" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M256 88v308" stroke="#D4AF37" stroke-width="4" stroke-opacity="0.4"/>
+  <rect x="168" y="200" width="52" height="44" rx="4" fill="#D4AF37" fill-opacity="0.9"/>
+  <rect x="292" y="200" width="52" height="44" rx="4" fill="#D4AF37" fill-opacity="0.9"/>
+  <rect x="168" y="268" width="52" height="44" rx="4" fill="#D4AF37" fill-opacity="0.9"/>
+  <rect x="292" y="268" width="52" height="44" rx="4" fill="#D4AF37" fill-opacity="0.9"/>
+  <path d="M226 396v-64a30 30 0 0 1 60 0v64" fill="#C99A2E"/>
+  <text x="256" y="446" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="bold" fill="#F3E5AB" letter-spacing="6">AMP</text>
+</svg>
